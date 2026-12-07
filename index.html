@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="VerIASec Norte. Propuesta de cruce peatonal adaptativo para Boca del Río y protocolo de evaluación para México, Estados Unidos y Canadá.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#171a1e">
+  <title>VerIASec Norte · El cruce que se adapta</title>
+  <link rel="preload" href="assets/barlow-condensed-800.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio" aria-label="VerIASec Norte, inicio">
+        <span class="crossing-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>VerIASec<span class="brand-north">NORTE</span></span>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="#diagnostico">Diagnóstico</a>
+        <a href="#solucion">Solución</a>
+        <a href="#ecosistema">Ecosistema</a>
+        <a href="#piloto">Piloto</a>
+      </nav>
+      <a class="button button-outline header-cta" href="#simulador">Simular cruce</a>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="mini-line"></span> Universidad Veracruzana</p>
+          <h1 id="hero-title">El cruce que<br><span>se adapta.</span></h1>
+          <p class="hero-description">Un cruce peatonal que detecta si alguien sigue en la calzada y puede darle más tiempo. Una propuesta de Ingeniería Mecatrónica para Boca del Río.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#simulador"><span class="play-icon" aria-hidden="true"></span> Probar el simulador</a>
+            <a class="hero-secondary" href="#piloto">Conocer el piloto</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/cruce-cdmx.webp" width="1560" height="1040" alt="Personas cruzando la calle junto al Palacio de Correos en el Centro Histórico de la Ciudad de México." fetchpriority="high">
+          <span class="viewfinder" aria-hidden="true"></span>
+          <figcaption>
+            <span class="photo-place"><span class="photo-dot" aria-hidden="true"></span> Ciudad de México</span>
+            <a href="#creditos">Foto de contexto · Créditos</a>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="wrap hero-facts">
+        <div><span class="label">Piloto propuesto</span><strong>Boca del Río, Veracruz</strong></div>
+        <div><span class="label">Tecnología</span><strong>Visión y control local</strong></div>
+        <div><span class="label">Colaboración propuesta</span><strong>México · EE. UU. · Canadá</strong></div>
+      </div>
+    </section>
+
+    <section class="section evidence" id="diagnostico" aria-labelledby="evidence-title">
+      <div class="wrap">
+        <p class="eyebrow"><span class="mini-line"></span> Diagnóstico</p>
+        <div class="section-lead">
+          <h2 id="evidence-title">Cada segundo de cruce cuenta.</h2>
+          <p>Un intervalo fijo puede agotarse antes de que algunas personas lleguen a la banqueta. Cerca de un centro de rehabilitación, medir ese desfase es el primer paso para diseñar con quienes lo viven.</p>
+        </div>
+        <div class="stats" aria-label="Personas clasificadas como peatones fallecidas por siniestros viales en 2023">
+          <article class="stat stat-mex">
+            <h3>México</h3><strong>2,921</strong>
+            <a href="https://www.imt.mx/archivos/publicaciones/publicaciontecnica/pt903.pdf#page=24">IMT · tabla 1.2</a>
+          </article>
+          <article class="stat">
+            <h3>Estados Unidos</h3><strong>7,314</strong>
+            <a href="https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813727.pdf">NHTSA · FARS</a>
+          </article>
+          <article class="stat">
+            <h3>Canadá</h3><strong>318</strong>
+            <a href="https://tc.canada.ca/en/road-transportation/statistics-data/canadian-motor-vehicle-traffic-collision-statistics/2024/canadian-motor-vehicle-traffic-collision-statistics-2024">Transport Canada · cifra revisada</a>
+          </article>
+        </div>
+        <p class="table-note"><strong>Peatones fallecidos en 2023.</strong> Son conteos nacionales con definiciones y coberturas propias. La comparación de riesgo requiere denominadores de exposición. Para el piloto se levantará una línea base local.</p>
+        <aside class="local-context">
+          <div class="pin" aria-hidden="true"><span></span></div>
+          <div><h3>El punto de partida está en Veracruz.</h3><p>Se evaluará un cruce del entorno de CRIVER, en Boca del Río. Familias, personas usuarias y cuidadores revisarán la ruta, las rampas y el acceso al pulsador. El aforo y la auditoría vial definirán si el sitio es apto.</p></div>
+          <a href="https://criver.org.mx/">Conocer CRIVER</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section solution" id="solucion" aria-labelledby="solution-title">
+      <div class="wrap">
+        <p class="eyebrow"><span class="mini-line"></span> Propuesta de innovación</p>
+        <div class="section-lead">
+          <h2 id="solution-title">Detectar. Dar tiempo. Verificar.</h2>
+          <p>VerIASec Norte combina visión local, una solicitud accesible y un controlador vial independiente. Su aporte es integrar la extensión de tiempo con una prueba de equidad y un protocolo que otros equipos puedan replicar.</p>
+        </div>
+        <ol class="pipeline">
+          <li>
+            <div class="pipeline-icon icon-sensor" aria-hidden="true"></div>
+            <h3>Detectar ocupación</h3><p>Una cámara delimitada a la calzada estima presencia. Un pulsador accesible permite solicitar el cruce por una vía independiente.</p>
+          </li>
+          <li>
+            <div class="pipeline-icon icon-time" aria-hidden="true"></div>
+            <h3>Proteger el despeje</h3><p>Si persiste ocupación, el módulo puede pedir una extensión. El controlador autorizado aplica los mínimos, límites e interbloqueos del sitio.</p>
+          </li>
+          <li>
+            <div class="pipeline-icon icon-record" aria-hidden="true"></div>
+            <h3>Evaluar y corregir</h3><p>Una bitácora de eventos permite verificar faltas de detección, tiempos, fallos y energía. El grupo de usuarios revisa la experiencia de cruce.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section lab" id="simulador" aria-labelledby="lab-title">
+      <div class="wrap">
+        <p class="eyebrow"><span class="mini-line"></span> Demostración interactiva</p>
+        <div class="section-lead">
+          <h2 id="lab-title">Pon el cruce a prueba.</h2>
+          <p>Cambia el escenario y el ancho de la calle para ver cómo responden el tiempo de referencia, la extensión y el respaldo.</p>
+        </div>
+        <noscript><p class="noscript">El simulador requiere JavaScript. A 9 m, el escenario de paso pausado compara 11 s de referencia con 17 s aplicados. Una falla de sensor activa un respaldo didáctico de 18 s.</p></noscript>
+        <div class="lab-shell" data-lab>
+          <div class="lab-visual">
+            <div class="stage-header">
+              <span class="label stage-title"><span class="lab-led" aria-hidden="true"></span> Vista del cruce</span>
+              <span class="label">Escenario didáctico</span>
+            </div>
+            <div class="road-scene" id="road-scene" data-phase="ready" aria-hidden="true">
+              <div class="road"></div>
+              <div class="road-center"></div>
+              <div class="zebra"></div>
+              <div class="zone"></div>
+              <div class="stop-line"></div>
+              <div class="vehicle"><span></span></div>
+              <div class="person" id="person"><span></span></div>
+              <div class="signal"><i></i><i></i><i></i></div>
+              <div class="tactile tactile-top"></div><div class="tactile tactile-bottom"></div>
+              <div class="scene-key"><i></i> Zona de detección</div>
+            </div>
+            <div class="stage-footer">
+              <div><span class="label">Estado</span><strong id="phase-label">Listo para simular</strong></div>
+              <div class="stage-time"><span class="label">Tiempo simulado</span><strong id="clock">0 s</strong></div>
+            </div>
+            <div class="meters" aria-label="Comparación de tiempos en segundos">
+              <div class="meter meter-fixed"><div class="meter-label"><span>Referencia fija</span><strong id="fixed-value">11 s</strong></div><div class="bar-bg"><div class="bar" id="fixed-bar" style="--amount:65%"></div></div></div>
+              <div class="meter meter-active"><div class="meter-label"><span id="selected-label">Despeje adaptativo</span><strong id="selected-value">17 s</strong></div><div class="bar-bg"><div class="bar" id="selected-bar" style="--amount:100%"></div></div></div>
+            </div>
+          </div>
+          <div class="lab-controls">
+            <fieldset class="scenario">
+              <legend>Escenario</legend>
+              <label><input type="radio" name="scenario" value="habitual"><span><strong>Paso habitual</strong><small>Detección disponible</small></span></label>
+              <label><input type="radio" name="scenario" value="pausado" checked><span><strong>Paso pausado</strong><small>La persona requiere más tiempo</small></span></label>
+              <label><input type="radio" name="scenario" value="falla"><span><strong>Falla del sensor</strong><small>Opera el plan de respaldo</small></span></label>
+            </fieldset>
+            <div class="range-control">
+              <label for="cross-width">Distancia de cruce <output id="width-value" for="cross-width">9 m</output></label>
+              <input type="range" id="cross-width" min="6" max="14" step="1" value="9">
+              <div class="range-ends" aria-hidden="true"><span>6 m</span><span>14 m</span></div>
+            </div>
+            <div class="lab-actions">
+              <button type="button" class="button button-primary" id="run"><span class="play-icon" aria-hidden="true"></span><span id="run-label">Simular</span></button>
+              <button type="button" class="button button-outline" id="reset">Reiniciar</button>
+            </div>
+            <p id="scenario-result" class="scenario-result" role="status" aria-live="polite">La referencia queda 6 s corta. La simulación extiende el intervalo para cubrir el cruce.</p>
+            <p id="run-status" class="sr-only" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+        <details class="lab-notes">
+          <summary>Cómo se calculan los tiempos</summary>
+          <p>Tiempo = distancia ÷ velocidad, redondeado hacia arriba, más 3 s de margen. Referencia: 1.2 m/s. Paso pausado: 0.65 m/s. Respaldo ilustrativo: 0.60 m/s. El intervalo adaptativo conserva como mínimo la referencia y el respaldo usa un plan preconfigurado. En la vía, los tiempos, el despeje y la respuesta a fallos requieren un plan aprobado por la autoridad vial.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section regional" id="ecosistema" aria-labelledby="regional-title">
+      <div class="wrap">
+        <p class="eyebrow"><span class="mini-line"></span> Ecosistema y colaboración</p>
+        <div class="section-lead">
+          <h2 id="regional-title">Tres países, un protocolo común.</h2>
+          <p>México probaría el piloto. Los equipos de Estados Unidos y Canadá revisarían métricas y criterios de accesibilidad con resultados agregados y escenarios de prueba compartidos.</p>
+        </div>
+        <div class="regional-layout">
+          <div class="country-block" data-tabs>
+            <div class="tab-list" data-tablist aria-label="País en el ecosistema">
+              <button type="button" id="tab-mx" data-tab="mx">México</button>
+              <button type="button" id="tab-us" data-tab="us">EE. UU.</button>
+              <button type="button" id="tab-ca" data-tab="ca">Canadá</button>
+            </div>
+            <article class="country-panel" id="panel-mx" data-panel="mx">
+              <p class="eyebrow">Implementación y línea base</p><h3>México</h3>
+              <p>La UV/FIEE coordinaría la evaluación. Se propone invitar a CRIVER, el Ayuntamiento de Boca del Río, la autoridad titular de la vía y un integrador regional. Las NOM de diseño y señalización guiarían la revisión local.</p>
+              <div class="country-output"><strong>Entregable</strong><p>Ficha de sitio, línea base, protocolo de accesibilidad y pruebas en modo sombra.</p></div>
+              <a href="https://dof.gob.mx/nota_detalle_popup.php?codigo=5723137">Consultar NOM-004-SEDATU-2023</a>
+            </article>
+            <article class="country-panel" id="panel-us" data-panel="us">
+              <p class="eyebrow">Revisión de seguridad y accesibilidad</p><h3>Estados Unidos</h3>
+              <p>Se propondría al Highway Safety Research Center de UNC una revisión de la medición de conflictos y fallos. MUTCD y PROWAG ofrecen referentes para tiempos e indicaciones peatonales accesibles según su ámbito.</p>
+              <div class="country-output"><strong>Entregable</strong><p>Lista de revisión de pruebas y observaciones sobre la comparabilidad de los indicadores.</p></div>
+              <a href="https://www.access-board.gov/prowag/complete.html">Consultar PROWAG</a>
+            </article>
+            <article class="country-panel" id="panel-ca" data-panel="ca">
+              <p class="eyebrow">Transferencia a otro contexto</p><h3>Canadá</h3>
+              <p>Un equipo de la Universidad de Toronto y personal municipal serían invitados a revisar escenarios de baja velocidad, clima y mantenimiento. Toronto aporta un referente para evaluar tiempos peatonales diferenciados.</p>
+              <div class="country-output"><strong>Entregable</strong><p>Matriz de adaptación a otra jurisdicción con supuestos locales y pruebas de visibilidad.</p></div>
+              <a href="https://www.toronto.ca/wp-content/uploads/2020/08/945f-TS_Traffic-Management_Pedestrian-Timing-Guidelines-2020.pdf">Consultar guía de Toronto</a>
+            </article>
+          </div>
+          <div class="helix-block">
+            <h3>Quíntuple Hélice</h3>
+            <dl class="helix-list">
+              <div><dt>Academia</dt><dd>UV/FIEE desarrolla el método y evalúa el piloto.</dd></div>
+              <div><dt>Empresas</dt><dd>Integrador regional instala, documenta y mantiene.</dd></div>
+              <div><dt>Gobierno</dt><dd>La autoridad titular de la vía autoriza y puede suspender la prueba.</dd></div>
+              <div><dt>Sociedad civil</dt><dd>CRIVER, usuarios y cuidadores codiseñan y revisan el acceso.</dd></div>
+              <div><dt>Ambiente</dt><dd>Área ambiental municipal y gestor de residuos miden energía y acuerdan retiro de equipos.</dd></div>
+            </dl>
+          </div>
+        </div>
+        <p class="regional-note"><strong>Alianzas propuestas.</strong> Un convenio local fijaría responsables, mantenimiento y retiro. Un acuerdo de intercambio limitaría el material compartido a documentación, pruebas sintéticas e indicadores agregados. Los capítulos 19 y 25 del T-MEC orientan la confianza digital y la colaboración con pymes. <a href="https://www.ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement/agreement-between">Texto del tratado</a></p>
+      </div>
+    </section>
+
+    <section class="section roadmap" id="piloto" aria-labelledby="pilot-title">
+      <div class="wrap">
+        <p class="eyebrow"><span class="mini-line"></span> Implementación y medición</p>
+        <div class="section-lead">
+          <h2 id="pilot-title">Una prueba con condiciones claras.</h2>
+          <p>Dieciséis semanas propuestas para comprobar si el cruce puede mejorar el despeje, conservar un respaldo verificable y operar con recursos mantenibles.</p>
+        </div>
+        <ol class="timeline">
+          <li><span class="label">Semanas 1–3</span><h3>Auditar y acordar</h3><p>Aforo, geometría, contraste de riesgos, codiseño y línea base. Selección del sitio con la autoridad.</p></li>
+          <li><span class="label">Semanas 4–7</span><h3>Integrar en banco</h3><p>Pruebas de accesibilidad y 40 ensayos de fallos. Revisión de la seguridad del controlador.</p></li>
+          <li><span class="label">Semanas 8–11</span><h3>Observar en sombra</h3><p>El módulo recomienda y registra. La señalización sigue con su plan autorizado durante las pruebas.</p></li>
+          <li><span class="label">Semanas 12–16</span><h3>Validar y decidir</h3><p>Operación supervisada si se aprueba. Comparación con la línea base, revisión comunitaria y decisión.</p></li>
+        </ol>
+        <div class="pilot-grid">
+          <section class="pilot-metrics" aria-labelledby="metric-title">
+            <h3 id="metric-title">Metas del piloto</h3>
+            <dl class="metrics-list">
+              <div><dt><span>≥95 %</span> detección de ocupación</dt><dd>Sensibilidad global frente al registro de observadores. Meta de ≥90 % por condición evaluada.</dd></div>
+              <div><dt><span>−30 %</span> cruces fuera de tiempo</dt><dd>Reducción relativa entre periodos con al menos 200 cruces válidos en cada uno.</dd></div>
+              <div><dt><span>≤5 pp</span> brecha de despeje</dt><dd>Diferencia absoluta entre cruce pausado y el resto en la proporción que termina a tiempo.</dd></div>
+              <div><dt><span>0</span> fases incompatibles</dt><dd>Una fase incompatible observada detiene la prueba. Se publica el número de ciclos verificados.</dd></div>
+            </dl>
+          </section>
+          <section class="pilot-budget" aria-labelledby="budget-title">
+            <h3 id="budget-title">Presupuesto indicativo</h3>
+            <div class="big-budget"><strong>$143,000</strong><span>MXN · puesta en marcha</span></div>
+            <dl><div><dt>Visión y cómputo local</dt><dd>$32,000</dd></div><div><dt>Control e interfaz accesible</dt><dd>$36,000</dd></div><div><dt>Instalación y auditoría</dt><dd>$31,000</dd></div><div><dt>Evaluación y formación</dt><dd>$22,000</dd></div><div><dt>Refacciones</dt><dd>$9,000</dd></div><div><dt>Contingencia</dt><dd>$13,000</dd></div></dl>
+            <p>Operación estimada en $18,000 MXN por año. El cálculo supone que se reutiliza infraestructura apta y excluye obra civil mayor.</p>
+          </section>
+        </div>
+        <div class="ethics">
+          <article><h3>Acceso sin teléfono</h3><p>Pulsador utilizable, señales perceptibles y revisión de rampas con personas usuarias. El control sigue una estrategia accesible de respaldo.</p></article>
+          <article><h3>Datos mínimos</h3><p>Imágenes en memoria volátil, eventos sin identificadores y difusión agrupada. Registro local por 30 días y agregados por 12 meses.</p></article>
+          <article><h3>Mantenimiento y energía</h3><p>Meta media de 35 W para sensores y cómputo. Revisión mensual, piezas sustituibles y gestión autorizada de residuos electrónicos.</p></article>
+        </div>
+        <p class="table-note">Los valores son metas de diseño y montos presupuestados. El piloto medirá el despeje y los conflictos observables. Estimar un efecto sobre lesiones requeriría mayor escala y seguimiento.</p>
+      </div>
+    </section>
+
+    <section class="section learning" id="modulos" aria-labelledby="learning-title">
+      <div class="wrap">
+        <p class="eyebrow"><span class="mini-line"></span> Integración de aprendizajes</p>
+        <div class="section-lead">
+          <h2 id="learning-title">Cinco módulos, cinco decisiones.</h2>
+          <p>De la gobernanza del piloto a la medición del algoritmo, cada aprendizaje produce una decisión que el equipo puede verificar.</p>
+        </div>
+        <div class="module-list">
+          <details open><summary><span class="module-number">M1</span><span>Ecosistemas y modelos de hélice</span></summary><div><p>La triple hélice aporta desarrollo, integración y autoridad. La cuarta incorpora a las personas usuarias en el diseño. La quinta introduce energía, mantenimiento y destino del equipo como criterios de continuidad.</p><p><strong>Evidencia:</strong> acta de gobernanza, prueba participativa y plan de ciclo de vida.</p></div></details>
+          <details><summary><span class="module-number">M2</span><span>Contexto histórico y digital</span></summary><div><p>El TLCAN entró en vigor en 1994 y el T-MEC en 2020. La detección automática de peatones ya se estudiaba hacia 2000. El cómputo en el borde permite llevar esa línea de trabajo a equipos compactos con decisiones locales.</p><p><strong>Evidencia:</strong> interfaz documentada y trazabilidad entre los precedentes y el diseño local.</p></div></details>
+          <details><summary><span class="module-number">M3</span><span>Actores y colaboración transfronteriza</span></summary><div><p>Un piloto mexicano generaría resultados para revisión externa de Estados Unidos y Canadá. El capítulo 25 del T-MEC ofrece un marco para explorar cooperación entre pymes. La protección del capítulo 19 informa el diseño de intercambio, sujeto a las reglas locales.</p><p><strong>Evidencia:</strong> ficha técnica bilingüe, guion de fallas y diccionario de datos agregados.</p></div></details>
+          <details><summary><span class="module-number">M4</span><span>Retos éticos y acceso equitativo</span></summary><div><p>Se solicita el cruce sin teléfono, se somete el pulsador a pruebas con usuarios y se mide la brecha de despeje. La cámara trabaja con un área acotada y la evidencia pública se limita a grupos suficientemente grandes.</p><p><strong>Evidencia:</strong> evaluación de privacidad, auditoría por condiciones y canal de quejas presencial.</p></div></details>
+          <details><summary><span class="module-number">M5</span><span>Tendencias emergentes</span></summary><div><p>Visión en el borde, seguimiento temporal y simulación permiten ensayar el control bajo lluvia, poca luz, oclusión y pérdida de conexión. El modo sombra mide desempeño antes de solicitar control de la señal.</p><p><strong>Evidencia:</strong> matriz de pruebas, latencia p95 y registro de activación de respaldo.</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section sources" id="creditos" aria-labelledby="sources-title">
+      <div class="wrap sources-grid">
+        <div><p class="eyebrow"><span class="mini-line"></span> Trazabilidad</p><h2 id="sources-title">Fuentes y créditos.</h2><p>Los datos, las decisiones de diseño y el material visual tienen referencias consultables.</p></div>
+        <div class="sources-list">
+          <details open><summary>Evidencia vial y normativa</summary>
+            <ul class="reference-list">
+              <li><a href="https://www.imt.mx/archivos/publicaciones/publicaciontecnica/pt903.pdf">Casanova Zavala et al. (2025), <cite>Estadísticas de seguridad vial de México para IRTAD</cite></a></li>
+              <li><a href="https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813727.pdf">NHTSA (2025), <cite>Pedestrians: 2023 data</cite></a></li>
+              <li><a href="https://tc.canada.ca/en/road-transportation/statistics-data/canadian-motor-vehicle-traffic-collision-statistics/2024/canadian-motor-vehicle-traffic-collision-statistics-2024">Transport Canada (2026), <cite>Canadian motor vehicle traffic collision statistics: 2024</cite></a></li>
+              <li><a href="https://www.who.int/publications/i/item/9789240086517/">Organización Mundial de la Salud (2023), <cite>Global status report on road safety 2023</cite></a></li>
+              <li><a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMSV.pdf">Ley General de Movilidad y Seguridad Vial</a></li>
+              <li><a href="https://platiica.economia.gob.mx/normalizacion/nom-034-sct2-sedatu-2022/">NOM-034-SCT2/SEDATU-2022</a> · <a href="https://dof.gob.mx/nota_detalle_popup.php?codigo=5723137">NOM-004-SEDATU-2023</a></li>
+              <li><a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LGPDPPSO.pdf">Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados</a></li>
+              <li><a href="https://mutcd.fhwa.dot.gov/kno_11th_Editionr1.htm">FHWA, <cite>MUTCD</cite>, 11.ª edición, revisión 1</a> · <a href="https://www.access-board.gov/prowag/complete.html">U.S. Access Board, PROWAG</a></li>
+              <li><a href="https://www.toronto.ca/wp-content/uploads/2020/08/945f-TS_Traffic-Management_Pedestrian-Timing-Guidelines-2020.pdf">City of Toronto (2019), <cite>Pedestrian timing at signalised intersections</cite></a></li>
+              <li><a href="https://www.ustr.gov/trade-agreements/free-trade-agreements/united-states-mexico-canada-agreement/agreement-between">T-MEC, texto oficial de los capítulos 19 y 25</a> · <a href="https://ustr.gov/about-us/policy-offices/press-office/ustr-archives/north-american-free-trade-agreement-nafta">Archivo oficial del TLCAN</a></li>
+            </ul>
+          </details>
+          <details><summary>Investigación académica</summary>
+            <ul class="reference-list">
+              <li><a href="https://doi.org/10.1186/2192-5372-1-2">Carayannis, Barth y Campbell (2012) · Quíntuple Hélice</a></li>
+              <li><a href="https://doi.org/10.1016/S0048-7333(99)00055-4">Etzkowitz y Leydesdorff (2000) · Triple Hélice</a></li>
+              <li><a href="https://doi.org/10.3141/1705-06">Hughes et al. (2000) · Detección peatonal</a></li>
+              <li><a href="https://doi.org/10.1177/0361198196153800104">Knoblauch, Pietrucha y Nitzburg (1996) · Velocidades de cruce</a></li>
+              <li><a href="https://doi.org/10.1016/j.aap.2010.03.021">Laureshyn, Svensson y Hydén (2010) · Seguridad vial observable</a></li>
+              <li><a href="https://doi.org/10.1109/MC.2017.9">Satyanarayanan (2017) · Cómputo en el borde</a></li>
+              <li><a href="https://doi.org/10.1109/JIOT.2016.2579198">Shi et al. (2016) · Arquitectura de borde</a></li>
+              <li><a href="https://doi.org/10.1007/978-3-031-20047-2_1">Zhang et al. (2022) · Seguimiento ByteTrack</a></li>
+            </ul>
+          </details>
+          <details><summary>Fotografía, ilustración y tipografía</summary>
+            <ul class="reference-list">
+              <li>Ehécatl Cabrera (2023), <a href="https://commons.wikimedia.org/wiki/File:Cruce_peatonal_a_un_costado_del_Palacio_de_Correos.jpg"><cite>Cruce peatonal a un costado del Palacio de Correos</cite></a>, Wikimedia Commons. Recorte y conversión WebP bajo <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+              <li>Escena, simulación y diagramas de elaboración propia para el proyecto.</li>
+              <li>Barlow Condensed y DM Sans, distribuidas bajo SIL Open Font License. Licencias de <a href="assets/OFL-Barlow-Condensed.txt">Barlow Condensed</a> y <a href="assets/OFL-DM-Sans.txt">DM Sans</a>.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <a class="brand" href="#inicio" aria-label="VerIASec Norte, volver al inicio">
+        <span class="crossing-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>VerIASec<span class="brand-north">NORTE</span></span>
+      </a>
+      <div><strong>Iván Cubría Flores · S22002522</strong><p>Ingeniería Mecatrónica · Facultad de Ingeniería Eléctrica y Electrónica · Región Veracruz</p></div>
+      <div><strong>Experiencia educativa</strong><p>Ecosistemas de Innovación en Estados Unidos, Canadá y México</p></div>
+    </div>
+  </footer>
+</body>
+</html>
